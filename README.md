@@ -1,6 +1,6 @@
 # Koneya
 
-Prototype social web responsive conçu pour le Cameroun. Le monorepo contient Next.js App Router, TypeScript, Tailwind, une API FastAPI indépendante, PostgreSQL, SQLAlchemy 2 et Alembic. Les modules backend sont séparés à la racine de `backend/` : `models/`, `schemas/`, `controllers/`, `routes/`, `services/`, `middleware/` et `db/database.py`.
+Prototype social web responsive conçu . Le monorepo contient Next.js App Router, TypeScript, Tailwind, une API FastAPI indépendante, PostgreSQL, SQLAlchemy 2 et Alembic. Les modules backend sont séparés à la racine de `backend/` : `models/`, `schemas/`, `controllers/`, `routes/`, `services/`, `middleware/` et `db/database.py`.
 
 ## Démarrage local
 

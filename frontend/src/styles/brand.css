@@ -1,0 +1,18 @@
+.kora-logo{display:inline-flex;align-items:center;gap:9px;min-width:0;color:inherit;text-decoration:none}
+.kora-logo-mark{display:block;width:38px;height:38px;flex:none}
+.kora-logo-copy{display:grid;gap:2px;min-width:0;text-align:left}
+.kora-logo-copy strong{font-size:30px;font-weight:900;line-height:.95;letter-spacing:.025em;color:#f47718}
+.kora-logo-copy small{font-size:8px;font-weight:750;line-height:1.2;letter-spacing:.13em;color:#f1b17d;white-space:nowrap}
+.brand-lockup{flex-direction:row;align-items:center;gap:11px}
+.brand-lockup .kora-logo-mark{width:39px;height:39px}
+.brand-lockup .kora-logo-copy strong{font-size:33px}
+.brand-lockup .brand-caption{margin:0;color:#f1b17d;font-size:9px;letter-spacing:.1em}
+.auth-brand{display:flex;margin-bottom:22px}
+.auth-brand .kora-logo-mark{width:43px;height:43px}
+.auth-brand .kora-logo-copy strong{font-size:35px}
+.auth-brand .kora-logo-copy small{font-size:9px}
+.onboarding-brand{flex-direction:row;align-items:center;gap:12px}
+.onboarding-brand .kora-logo-mark{width:49px;height:49px}
+.onboarding-brand .kora-logo-copy strong{font-size:40px}
+.onboarding-brand .kora-logo-copy small{font-size:10px}
+@media(max-width:760px){.brand-lockup{gap:8px}.brand-lockup .kora-logo-mark{width:34px;height:34px}.brand-lockup .kora-logo-copy strong{font-size:29px}.brand-lockup .brand-caption{font-size:7px;letter-spacing:.07em}.onboarding-brand{min-width:0;padding-right:14px}.onboarding-brand .kora-logo-mark{width:39px;height:39px}.onboarding-brand .kora-logo-copy strong{font-size:32px}.onboarding-brand .kora-logo-copy small{font-size:7px}}
